@@ -1,0 +1,9 @@
+{
+  "name": "MMM-HollywoodMovies",
+  "version": "1.0.0",
+  "description": "MagicMirror² module: displays upcoming Hollywood movie releases with posters, cast, and dates via TMDB API.",
+  "main": "MMM-HollywoodMovies.js",
+  "keywords": ["MagicMirror", "movies", "TMDB", "Hollywood", "upcoming"],
+  "license": "MIT",
+  "dependencies": {}
+}
