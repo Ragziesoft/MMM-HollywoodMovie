@@ -27,7 +27,7 @@ Preview
 Installation
 1. Clone the module into your MagicMirror modules folder:
 bashcd ~/MagicMirror/modules
-git clone https://github.com/YOUR_USERNAME/MMM-HollywoodMovies.git
+git clone https://github.com/Ragziesoft/MMM-HollywoodMovies.git
 2. Get a free TMDB API key:
 
 Sign up at themoviedb.org (free)
@@ -45,19 +45,29 @@ js{
 4. Restart MagicMirror.
 
 Configuration
-OptionDefaultDescriptionapiKey""Required. Your TMDB API keymaxMovies5Maximum number of movies to displaymonthsAhead6Look-ahead window in monthsupdateInterval21600000Refresh interval in milliseconds (6 hours)language"en-US"TMDB language coderegion"US"TMDB region for release datesposterSize"w154"Poster width: w92, w154, w185, w342leadActorCount3Number of lead actors to displayanimationSpeed1000DOM update fade speed in ms
+OptionDefaultDescriptionapiKey""Required. 
+Your TMDB API key
+maxMovies5 Maximum number of movies to display
+monthsAhead6Look-ahead window in monthsupdateInterval21600000
+Refresh interval in milliseconds (6 hours)
+language"en-US"TMDB language code
+region"US"TMDB region for release dates
+posterSize"w154"Poster width: w92, w154, w185, w342
+leadActorCount:3
+Number of lead actors to display
+animationSpeed1 000DOM update fade speed in ms
 Full config example
 js{
     module: "MMM-HollywoodMovies",
     position: "top_right",
     config: {
-        apiKey:         "YOUR_TMDB_API_KEY_HERE",
+        apiKey:         "YOUR_TMDB_API_KEY_HERE", // free API key
         maxMovies:      5,
         monthsAhead:    6,
-        updateInterval: 21600000,
+        updateInterval: 21600000,   //6 Hours
         language:       "en-US",
         region:         "US",
-        posterSize:     "w185",
+        posterSize:     "w185",    //w92, w154, w185, w342
         leadActorCount: 3,
         animationSpeed: 1000,
     }
